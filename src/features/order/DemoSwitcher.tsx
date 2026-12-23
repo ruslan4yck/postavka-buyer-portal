@@ -33,7 +33,7 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
                   aria-pressed={active}
                   onClick={() => onChange(id)}
                   data-testid={`scenario-${id}`}
-                  className={`flex min-h-8 items-center gap-1.5 whitespace-nowrap rounded-[5px] px-2.5 text-left text-xs font-medium transition-colors ${
+                  className={`flex min-h-8 min-w-0 items-center gap-1.5 rounded-[5px] sm:whitespace-nowrap px-2.5 text-left text-xs font-medium transition-colors ${
                     active ? 'bg-surface text-ink shadow-(--shadow-card)' : 'text-muted hover:text-ink'
                   }`}
                 >
