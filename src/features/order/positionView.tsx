@@ -77,7 +77,7 @@ export function formatQuantity(item: OrderItem): string {
 
 export function PriceValue({ kopecks }: { kopecks: number | null }) {
   if (kopecks === null) {
-    return <span className="text-sm text-muted">Не рассчитано</span>;
+    return <span className="whitespace-nowrap text-[13px] text-muted">Не рассчитано</span>;
   }
   return <span className="tabular text-sm text-ink">{formatRub(kopecks)}</span>;
 }
@@ -85,7 +85,7 @@ export function PriceValue({ kopecks }: { kopecks: number | null }) {
 export function LineTotalValue({ item }: { item: OrderItem }) {
   const total = getLineTotal(item);
   if (total === null) {
-    return <span className="text-sm text-muted">Не рассчитано</span>;
+    return <span className="whitespace-nowrap text-[13px] text-muted">Не рассчитано</span>;
   }
   return <span className="tabular text-sm font-semibold text-ink">{formatRub(total)}</span>;
 }

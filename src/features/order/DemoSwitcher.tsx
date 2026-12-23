@@ -54,7 +54,7 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
             Вернуть исходное состояние
           </button>
         </div>
-        <p className="text-xs text-muted lg:ml-auto lg:max-w-[440px] lg:text-right" aria-live="polite">
+        <p className="hidden text-xs text-muted sm:block lg:ml-auto lg:max-w-[440px] lg:text-right" aria-live="polite">
           {scenario.reviewerNote}
         </p>
       </div>

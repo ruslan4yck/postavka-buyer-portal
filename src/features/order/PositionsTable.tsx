@@ -17,8 +17,8 @@ export function PositionsTable({ items, highlightPending, showSynthetic }: Posit
         <col className="w-12" />
         <col />
         <col className="w-[84px]" />
-        <col className="w-[104px]" />
-        <col className="w-[116px]" />
+        <col className="w-[112px]" />
+        <col className="w-[120px]" />
         <col className="w-[148px]" />
       </colgroup>
       <thead>
@@ -61,13 +61,13 @@ export function PositionsTable({ items, highlightPending, showSynthetic }: Posit
                 className={`border-b border-line align-top last:border-b-0 ${accent ? 'bg-warning-50/70' : ''}`}
               >
                 <td
-                  className={`tabular py-4 pl-5 pr-2 text-sm font-medium text-muted ${
+                  className={`tabular py-3.5 pl-5 pr-2 text-sm font-medium text-muted ${
                     accent ? 'shadow-[inset_3px_0_0_var(--color-warning-500)]' : ''
                   }`}
                 >
                   {item.id}
                 </td>
-                <td className="px-3 py-4">
+                <td className="px-3 py-3.5">
                   <PositionNames item={item} showSynthetic={showSynthetic} />
                   {pending && highlightPending ? (
                     <div className="mt-2">
@@ -75,13 +75,13 @@ export function PositionsTable({ items, highlightPending, showSynthetic }: Posit
                     </div>
                   ) : null}
                 </td>
-                <td className="tabular whitespace-nowrap px-3 py-4 text-right text-sm text-ink">
+                <td className="tabular whitespace-nowrap px-3 py-3.5 text-right text-sm text-ink">
                   {formatQuantity(item)}
                 </td>
-                <td className="px-3 py-4 text-right">
+                <td className="px-3 py-3.5 text-right">
                   <PriceValue kopecks={item.status === 'matched' ? item.unitPriceKopecks : null} />
                 </td>
-                <td className="px-3 py-4 text-right">
+                <td className="px-3 py-3.5 text-right">
                   <LineTotalValue item={item} />
                 </td>
                 <td className="py-4 pl-3 pr-5">

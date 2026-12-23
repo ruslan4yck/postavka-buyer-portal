@@ -68,7 +68,7 @@ export function InvoicePreviewDialog({ invoice, open, onClose, onDownload }: Inv
         if (event.target === event.currentTarget) onClose();
       }}
       data-testid="invoice-preview"
-      className="m-auto h-[min(92dvh,960px)] w-[min(96vw,920px)] max-w-none overflow-hidden rounded-lg border border-line bg-surface p-0 text-ink shadow-(--shadow-pop) backdrop:bg-transparent"
+      className="m-auto h-[min(92dvh,960px)] w-[min(96vw,920px)] max-w-none overflow-hidden rounded-lg border border-line bg-surface p-0 text-ink shadow-(--shadow-pop)"
     >
       {open ? (
         <motion.div
@@ -97,6 +97,7 @@ export function InvoicePreviewDialog({ invoice, open, onClose, onDownload }: Inv
               <button
                 type="button"
                 onClick={onClose}
+                autoFocus
                 aria-label="Закрыть предпросмотр"
                 className="inline-flex size-9 items-center justify-center rounded-md text-muted hover:bg-subtle hover:text-ink"
               >

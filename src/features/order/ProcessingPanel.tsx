@@ -89,7 +89,7 @@ export function ProcessingPanel({ stage, totals, className = '' }: ProcessingPan
         <div className="mt-5 grid gap-3 border-t border-line pt-4 sm:grid-cols-2 sm:gap-5">
           <div className="flex flex-col gap-1">
             <p className="text-xs font-medium uppercase tracking-[0.04em] text-muted">Сейчас</p>
-            <p className="text-sm text-ink">{info.explain(totals)}</p>
+            <p className="text-sm text-ink">{info.detail}</p>
             <p className="mt-1 flex items-center gap-1.5 text-sm text-muted">
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
               {next ? (

@@ -7,14 +7,14 @@ interface AppHeaderProps {
 
 export function AppHeader({ onShowRequisites }: AppHeaderProps) {
   return (
-    <header className="sticky top-0 z-30 border-b border-line bg-surface/95 backdrop-blur-[2px]">
+    <header className="sticky top-0 z-30 border-b border-line bg-surface">
       <div className="mx-auto flex h-14 max-w-[1360px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <div className="flex min-w-0 items-center gap-3">
           <ProductMark />
-          <div className="flex min-w-0 items-baseline gap-2.5">
-            <span className="text-[15px] font-semibold tracking-[-0.01em] text-ink">Поставка</span>
+          <div className="flex min-w-0 flex-col sm:flex-row sm:items-baseline sm:gap-2.5">
+            <span className="text-[15px] font-semibold leading-5 tracking-[-0.01em] text-ink">Поставка</span>
             <span aria-hidden="true" className="hidden h-4 w-px self-center bg-line sm:block" />
-            <span className="hidden truncate text-sm text-muted sm:inline">Кабинет покупателя</span>
+            <span className="truncate text-xs leading-4 text-muted sm:text-sm">Кабинет покупателя</span>
           </div>
         </div>
         <div className="flex items-center gap-2">
