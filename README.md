@@ -4,12 +4,16 @@
 
 «Поставка» — вымышленное название интерфейса. Все реквизиты и документы учебные, счёт не предназначен для оплаты.
 
-**Демо:** _ссылка будет добавлена после публикации_
-**Код:** _ссылка будет добавлена после публикации_
+**Демо:** https://postavka-buyer-portal.vercel.app  
+**Код:** https://github.com/ruslan4yck/postavka-buyer-portal
 
 ## Скриншоты
 
-_Добавляются после визуальной проверки опубликованной версии._
+Сняты с опубликованной версии.
+
+| Компьютер, исходный сценарий B | Компьютер, сценарий C «Согласование» | Телефон, сценарий B |
+| --- | --- | --- |
+| ![Сценарий B на компьютере](docs/screenshots/desktop-scenario-b.png) | ![Сценарий C на компьютере](docs/screenshots/desktop-scenario-c.png) | ![Сценарий B на телефоне](docs/screenshots/mobile-scenario-b.png) |
 
 ## Стек и почему он
 
@@ -69,7 +73,7 @@ npm run invoice:pdf
 2. На vercel.com: **Add New → Project → Import** нужного репозитория.
 3. Framework Preset определяется как **Vite** (настройки также заданы в `vercel.json`: `npm run build`, папка `dist`).
 4. **Deploy**. Каждый следующий push в `main` публикуется автоматически.
-5. Проверить, что в **Settings → Deployment Protection** для production-ссылки не включена Vercel Authentication — демо должно открываться без входа.
+5. В **Settings → Deployment Protection** оставить Vercel Authentication только для Preview-деплоев (так настроено у демо): production-ссылка открывается без входа.
 
 Вариант 2 — через CLI:
 

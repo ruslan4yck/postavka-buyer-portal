@@ -33,7 +33,7 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
                   aria-pressed={active}
                   onClick={() => onChange(id)}
                   data-testid={`scenario-${id}`}
-                  className={`flex min-h-8 items-center gap-1.5 rounded-[5px] px-2.5 text-left text-xs font-medium transition-colors ${
+                  className={`flex min-h-8 items-center gap-1.5 whitespace-nowrap rounded-[5px] px-2.5 text-left text-xs font-medium transition-colors ${
                     active ? 'bg-surface text-ink shadow-(--shadow-card)' : 'text-muted hover:text-ink'
                   }`}
                 >
@@ -48,7 +48,7 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
             type="button"
             onClick={onReset}
             disabled={isDefault}
-            className="inline-flex min-h-8 items-center gap-1 rounded-md px-2 text-xs font-medium text-accent transition-colors hover:bg-surface disabled:cursor-default disabled:text-faint disabled:hover:bg-transparent"
+            className="inline-flex min-h-8 items-center gap-1 whitespace-nowrap rounded-md px-2 text-xs font-medium text-accent transition-colors hover:bg-surface disabled:cursor-default disabled:text-faint disabled:hover:bg-transparent"
           >
             <RotateCcw aria-hidden="true" className="size-3.5" />
             Вернуть исходное состояние
