@@ -1,0 +1,14 @@
+{
+  "id": 10,
+  "clientName": "Тройник DN160/110 45°",
+  "supplierName": "Тройник ПВХ редукционный для наружной канализации DN160/110, 45°",
+  "supplierSku": "DEMO-010-SYN",
+  "quantity": 4,
+  "unit": "шт.",
+  "unitPriceKopecks": 165000,
+  "lineTotalKopecks": 660000,
+  "shippingEta": "5-7 рабочих дней после оплаты",
+  "status": "matched",
+  "isSynthetic": true,
+  "_comment": "Синтетические демонстрационные данные для сценариев C и D. В исходной заявке цены, товара и срока по позиции 10 нет."
+}
