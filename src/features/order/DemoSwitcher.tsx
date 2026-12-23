@@ -17,13 +17,13 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
   const scenario = SCENARIOS[current];
   return (
     <section aria-labelledby="demo-switcher-title" className="border-b border-dashed border-line-strong bg-[#EEF0F3]">
-      <div className="mx-auto flex max-w-[1360px] flex-col gap-2 px-4 py-2.5 sm:px-6 lg:flex-row lg:items-center lg:gap-4 lg:px-8">
+      <div className="mx-auto flex max-w-[1360px] flex-col gap-2 px-4 py-2.5 sm:px-6 lg:px-8 xl:flex-row xl:items-center xl:gap-4">
         <h2 id="demo-switcher-title" className="flex shrink-0 items-center gap-1.5 text-xs font-medium text-muted">
           <Eye aria-hidden="true" className="size-3.5" />
           Для проверяющего: демо-состояния заявки
         </h2>
-        <div className="flex flex-wrap items-center gap-2">
-          <div role="group" aria-label="Демо-состояние" className="grid grid-cols-2 gap-1 rounded-md bg-line/70 p-0.5 sm:flex">
+        <div className="flex min-w-0 flex-wrap items-center gap-2">
+          <div role="group" aria-label="Демо-состояние" className="grid grid-cols-2 gap-1 rounded-md bg-line/70 p-0.5 sm:flex sm:flex-wrap">
             {SCENARIO_IDS.map((id) => {
               const active = id === current;
               return (
@@ -54,7 +54,7 @@ export function DemoSwitcher({ current, onChange, onReset, isDefault }: DemoSwit
             Вернуть исходное состояние
           </button>
         </div>
-        <p className="hidden text-xs text-muted sm:block lg:ml-auto lg:max-w-[440px] lg:text-right" aria-live="polite">
+        <p className="hidden text-xs text-muted sm:block xl:ml-auto xl:max-w-[400px] xl:text-right" aria-live="polite">
           {scenario.reviewerNote}
         </p>
       </div>
